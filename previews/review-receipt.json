@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 37376,
-    "path": "\\\\?\\C:\\github\\poiesis\\corridor-eyre-highway-nullarbor-a1\\dist\\corridor-eyre-highway-nullarbor-a1.10d",
+    "path": "\\/?/<workspace>/poiesis/corridor-eyre-highway-nullarbor-a1/dist/corridor-eyre-highway-nullarbor-a1.10d",
     "sha256": "777a4ab70e868eccc8e17e4de4cb035e3d795b9e3aeef29d15a964c0aa26713a"
   },
   "textures": {

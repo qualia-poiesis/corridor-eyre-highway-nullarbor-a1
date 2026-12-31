@@ -6,7 +6,7 @@ A long straight public seal on pale limestone shoulders, with the Bunda turnout,
 
 Public Eyre Highway A1, including the straight and the Bunda Cliffs turnout. Advisory signage is a board, not fauna.
 
-Authored geometric interpretation of a public route, not a survey model and not a street address. Basal contact on y = 0.0 m, +Y up, +Z forward. Manufactured carriageway, shoulders, swales, batters, bridge decks, and sign furniture only. Planting and stocking sockets are `poiesis:hasPlantingSocket` and `poiesis:hasStockingSocket` references to `https://ecopunk.org/entity/taxa/public-nullarbor-verge-socket`; this folder does not bake organisms or natural terrain.
+Authored geometric interpretation of a public route, not a survey model and not a street address. Basal contact on y = 0.0 m, +Y up, +Z forward. Manufactured carriageway, shoulders, swales, batters, bridge decks, and sign furniture only. Planting and stocking sockets are `poiesis:hasPlantingSocket` and `poiesis:hasStockingSocket` references to `https://ns.civics.au/ecopunk/entity/taxa/public-nullarbor-verge-socket`; this folder does not bake organisms or natural terrain.
 
 Articulated rig: beacon head yaw, flood-gauge slider, and hinged variable-message panel. Morph `WetBitumenRainSheen` tracks rain on the seal. Triggers: waypoint entry, rest-bay pullover, dusk wildlife advisory, and epoch roadworks.
 
