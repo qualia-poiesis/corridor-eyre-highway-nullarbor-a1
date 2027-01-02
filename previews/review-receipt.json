@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 271744,
-    "path": "\\\\?\\C:\\github\\poiesis\\corridor-eyre-highway-nullarbor-a1\\dist\\corridor-eyre-highway-nullarbor-a1.10d",
+    "path": "corridor-eyre-highway-nullarbor-a1/dist/corridor-eyre-highway-nullarbor-a1.10d",
     "sha256": "1fce97cfbd93efba1eb908b03ff115585554e18fe4a6b7c76405d2ae4903c3ad"
   },
   "textures": {
     "asset_key": "outputs/corridor-eyre-highway-nullarbor-a1.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\corridor-eyre-highway-nullarbor-a1\\dist\\corridor-eyre-highway-nullarbor-a1.hmc",
+    "hmc_path": "corridor-eyre-highway-nullarbor-a1/dist/corridor-eyre-highway-nullarbor-a1.hmc",
     "hmc_sha256": "4659d77f7d98fc1d2f7cbea9252460591835ec25a28fd18679185a7957514625",
     "requested": 0,
     "resident": 0
